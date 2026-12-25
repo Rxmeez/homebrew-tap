@@ -1,8 +1,8 @@
 # release: Homebrew cask for the self-signed build. scripts/ship.sh fills in the version, sha256 and Rxmeez/bitlathe, and
 # copies the result to Rxmeez/homebrew-tap (Casks/bitlathe.rb). Install with: brew install --cask rxmeez/tap/bitlathe
 cask "bitlathe" do
-  version "0.1.1"
-  sha256 "6a606f55ffd19b7987128a2fee9d7cec85c4768ff8303983b58a88520f29782f"
+  version "0.2.0"
+  sha256 "981a155bceb43698f033ddf64f3cdaf2f08598b3e15fd04c6734a84e76e70dd9"
 
   url "https://github.com/Rxmeez/bitlathe/releases/download/v#{version}/Bitlathe-#{version}.zip"
   name "Bitlathe"
