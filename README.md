@@ -28,6 +28,7 @@ cask "<cask>"
 
 | Name | Type | What it is | Status |
 | --- | --- | --- | --- |
+| [bqx](https://github.com/Rxmeez/bqx) | Formula | Fast, cost-guarded BigQuery TUI and agent-first CLI built in Rust. | Pre-built macOS & Linux binaries |
 | [superkeys](https://superkeys.space) | Cask | Your whole Mac, one key away: Caps Lock and right ⌘ become shortcuts for apps, windows, desktops, and keystrokes. | Updates itself (not notarised) |
 
 ## Layout
