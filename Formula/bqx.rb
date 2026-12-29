@@ -4,11 +4,8 @@ class Bqx < Formula
   license "MIT"
 
   livecheck do
-    url :homepage
-    strategy :github_latest
+    skip "Multi-platform binary formula updated on release"
   end
-
-  no_autobump! because: :requires_manual_review
 
   on_macos do
     on_arm do
