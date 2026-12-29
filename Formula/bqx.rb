@@ -9,34 +9,28 @@ class Bqx < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Rxmeez/bqx/releases/download/v0.13.0/bqx-aarch64-apple-darwin.tar.gz"
-      sha256 "b9555d7c417820b1d06e94487538b6ad6c83adfc3bc274165b8dc04ea5030da7"
+      url "https://github.com/Rxmeez/bqx/releases/download/v0.15.0/bqx-aarch64-apple-darwin.tar.gz"
+      sha256 "3a63b4d6a675ffd5f876c29a540c72ff390a0fde857265bb6dcec66d71f04870"
     end
     on_intel do
-      url "https://github.com/Rxmeez/bqx/releases/download/v0.13.0/bqx-x86_64-apple-darwin.tar.gz"
-      sha256 "8b7420095c78fd8297930190ec5592f33341792e16cb850e00689f08cadaa5be"
+      url "https://github.com/Rxmeez/bqx/releases/download/v0.15.0/bqx-x86_64-apple-darwin.tar.gz"
+      sha256 "a9b04aa937bbb6cd7e1ddada773870cb4f68f222e0f03ee303dbd0bf39b808fd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Rxmeez/bqx/archive/refs/tags/v0.13.0.tar.gz"
-      sha256 "cd3583428498ccfe224468b9aaee4316fc607179d608de36947bf6f5761f1821"
-
-      depends_on "rust" => :build
+      url "https://github.com/Rxmeez/bqx/releases/download/v0.15.0/bqx-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "59a923f3d033af6be5f9f0575cc490dac7b043728ce87daefed8b9734f962d6b"
     end
     on_intel do
-      url "https://github.com/Rxmeez/bqx/releases/download/v0.13.0/bqx-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a345ca9e3b1c36cffa65c26acbfe93a776438c00acbe9ac7d4556b1e21bb217f"
+      url "https://github.com/Rxmeez/bqx/releases/download/v0.15.0/bqx-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5e79f2344778575804392a744bd151dfb7ae64363979ddd34c1a316fd68533a9"
     end
   end
 
   def install
-    if File.exist?("bqx")
-      bin.install "bqx"
-    else
-      system "cargo", "install", *std_cargo_args
-    end
+    bin.install "bqx"
   end
 
   test do
