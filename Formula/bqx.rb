@@ -9,23 +9,23 @@ class Bqx < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Rxmeez/bqx/releases/download/v0.34.0/bqx-aarch64-apple-darwin.tar.gz"
-      sha256 "96539d61530acb0202732f83f8740f2b1e5e5ee151974948ee3626eff03da4a3"
+      url "https://github.com/Rxmeez/bqx/releases/download/v0.35.0/bqx-aarch64-apple-darwin.tar.gz"
+      sha256 "e903f479cd3241b93be0d446e47ab13dea475b9f45fdae291ff5cfdf00da2d07"
     end
     on_intel do
-      url "https://github.com/Rxmeez/bqx/releases/download/v0.34.0/bqx-x86_64-apple-darwin.tar.gz"
-      sha256 "35d91a3e7bb14b217d480409ece134fa924d6a6a090991275f1978a6cffa0c3d"
+      url "https://github.com/Rxmeez/bqx/releases/download/v0.35.0/bqx-x86_64-apple-darwin.tar.gz"
+      sha256 "beaa31b90ae2c46401df9df842ad600aaf36cd72a5792ad58143b8f3298bbae1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Rxmeez/bqx/releases/download/v0.34.0/bqx-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dd3a394791bffb3c401847bd38ef8a27bb9e716f781e814141d64da790c9d858"
+      url "https://github.com/Rxmeez/bqx/releases/download/v0.35.0/bqx-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "88be57392f6c30b5da276811bc5ae1b28c2caa8e66602fe514dcc84a83ea9371"
     end
     on_intel do
-      url "https://github.com/Rxmeez/bqx/releases/download/v0.34.0/bqx-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "17fac52290f309a2de0c03c7128d2742503496ce04bce5079021babd531f1f9f"
+      url "https://github.com/Rxmeez/bqx/releases/download/v0.35.0/bqx-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a14e60f97ae75fa1cc65ec5c0d84a7ad2f85e3843a7a8acc8bc979e277893f8b"
     end
   end
 
